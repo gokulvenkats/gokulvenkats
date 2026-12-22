@@ -1,46 +1,40 @@
-### Hi there 👋
+# Hi, I'm Gokul 👋
 
-## I'm Gokul, Full-Stack Developer working in India.
+**Software Engineer working on AI operations and site reliability at Cisco IT**, based in Bengaluru, India.
 
-- 🔭 I’m currently working as **Software Engineer @ Cisco**
-- 🌱 I’m currently learning **ML/AI & Quantum Computing**
-- 👯 I’m looking to collaborate on **Python** & **JavaScript** Projects
-- 🤔 I’m looking for help with **ML Concepts** 
-- 💬 Ask me about **design**, **development**, **programming** and **branding**
-- 📫 How to reach me: [@twitter/gokulvenkats](https://twitter.com/gokulvenkats) && [@linkedIn/gokulvenkats](https://www.linkedin.com/in/gokulvenkats)
-- 😄 Pronouns: It's **he/him**!
-- ⚡ Fun fact: I'm a huge fan of **Dragon Ball** 💥💨 **kamehameha**
+I've been building software since 2015: Python APIs and web apps, data pipelines, SD-WAN infrastructure, and now the network platforms that Cisco itself runs on.
 
-#### Know More
+[Portfolio](https://gokulvenkats.github.io/) · [Career & skills](https://gokulvenkats.github.io/about/) · [Résumé (PDF)](https://gokulvenkats.github.io/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/gokulvenkats) · [X](https://x.com/gokulvenkats)
+
+### What I do
+
+- 🔭 **Now:** I run core Cisco IT network platforms such as Catalyst Center, NSO and Splunk, automate policy updates, and bring AI into network operations
+- 🛠️ **Before:** SD-WAN reliability at Cisco, data pipelines for Apple (via Wipro), and full-stack development as Technology Lead at Elait
+- 🌱 **Learning:** AI engineering and quantum computing
+- 👯 **Happy to collaborate on:** Python and JavaScript projects
+- 😄 **Pronouns:** he/him
+- ⚡ **Fun fact:** I'm a huge fan of **Dragon Ball** 💥 *Kamehameha!*
+
+### Tech I work with
+
 ```python
 class Gokul:
+    name = "Gokul Venkatesan"
+    role = "Site Reliability & AI Operations Engineer @ Cisco IT"
 
-    def __init__(self):
-        self.username = 'gokulvenkats'
-        self.name = 'Gokul Venkatesan'
-        self.web = 'https://gokulvenkat.site'
-        self.twitter = '@gokulvenkats'
-        self.code = {
-            'frontend': ['HTML', 'CSS', 'JavaScript', 'Boostrap', 'ReactJS', 'Angular 2', 'TailWind'],
-            'backend': ['Python', 'Flask', 'Django', 'Falcon', 'NodeJS'],
-            'database': ['MySQL', 'SQL Server', 'Mongo DB', 'PostgreSQL'],
-            'devops': ['Docker', 'Nginx', 'GitHub Actions', 'AWS', 'Heroku', 'Azure DevOps'],
-            'tools': ['GIT', 'GitHub', 'GitLab', 'Numpy', 'Pandas', 'Jupyter notebook', 'SQLAlchemy', 'Redis', 'Celery'],
-            'misc': ['Firebase', 'GNU/Linux']
-        }
-        self.architecture = ['SPA', 'MVC', 'Serverless', 'microservices']
+    languages = ["Python", "TypeScript", "JavaScript", "SQL", "Bash"]
+    backend = ["Django", "Flask", "Falcon", "Node.js", "REST APIs"]
+    frontend = ["React", "Angular"]
+    ai = ["Generative AI", "AIOps"]
+    data = ["PostgreSQL", "MySQL", "MongoDB", "Pandas", "Tableau"]
+    cloud = ["AWS", "Azure", "Docker", "Kubernetes", "CI/CD"]
+    observability = ["Splunk", "Prometheus", "Grafana", "ThousandEyes"]
+    networking = ["Catalyst Center", "Cisco NSO", "SD-WAN", "Meraki", "Infoblox"]
 
     def __str__(self):
         return self.name
 
 
-if __name__ == '__main__':
-    me = Gokul()
+if __name__ == "__main__":
+    print(Gokul())
 ```
-
-<!--
-**gokulvenkats/gokulvenkats** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-https://shields.io/ | https://simpleicons.org/ | https://img.shields.io/badge/Gatsby-%23663399.svg?&style=for-the-badge&logo=gatsby&logoColor=white
-
-Here are some ideas to get you started:
--->
